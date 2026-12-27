@@ -2,7 +2,7 @@
   "name": "المساعد المالي المنزلي · Home Finance",
   "short_name": "ميزانية البيت",
   "description": "Household budget and expense tracker for the whole family, in Arabic and English.",
-  "id": "./",
+  "id": "/home-finance/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
